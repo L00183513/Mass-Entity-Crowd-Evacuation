@@ -2129,3 +2129,778 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.05-18.17.56:661][984]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 334.890106
 [2026.12.05-18.17.57:662][987]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
 [2026.12.05-18.17.57:662][987]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 335.557343, Update Interval: 319.400604
+[2026.12.05-18.23.19:330][952]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 657.559143
+[2026.12.05-18.23.20:330][955]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.05-18.23.20:331][955]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 658.226013, Update Interval: 304.839630
+[2026.12.05-18.28.30:998][887]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 969.227600
+[2026.12.05-18.28.31:998][890]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.05-18.28.31:998][890]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 969.894165, Update Interval: 300.296631
+[2026.12.05-18.33.48:239][836]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1286.468628
+[2026.12.05-18.33.49:239][839]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.05-18.33.49:239][839]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1287.134399, Update Interval: 350.996429
+[2026.12.05-18.35.05:565][ 68]LogHttp: Warning: HTTP request timed out after 3.00 seconds URL=https://www.google.com/generate_204
+[2026.12.05-18.35.35:564][158]LogHttp: Warning: HTTP request timed out after 3.00 seconds URL=https://www.google.com/generate_204
+[2026.12.05-18.40.01:572][956]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1659.802246
+[2026.12.05-18.40.02:572][959]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.05-18.40.02:572][959]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1660.468994, Update Interval: 308.944977
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: ================================================
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Total job queries 20,292, among them cache hits 3,966 (19.54%), DDC hits 14,336 (70.65%), Duplicates 1,684 (8.30%)
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Tracking 14,642 distinct input hashes that result in 13,605 distinct outputs (92.92%)
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: RAM used: 197.40 MiB of 3.20 GiB budget. Usage: 6.02%
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Shaders Compiled: 306
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Jobs assigned 306, completed 306 (100%)
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Average time worker was idle: 218.14 s
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Time job spent in pending queue: average 14.30 s, longest 23.55 s
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Job execution time: average 5.54 s, max 17.73 s
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Job life time (pending + execution): average 19.84 s, max 26.08
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Shader code size: total 13.206 MiB, numShaders 310, average 43.623 KiB, min 2.98 KiB, max 360.525 KiB
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 39.16 s
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Jobs were issued in 85 batches (only local compilation was used), average 3.60 jobs/batch
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Average processing rate: 7.81 jobs/sec
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Total thread time: 332.805 s
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Total thread preprocess time: 292.633 s
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Percentage time preprocessing: 87.93%
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Effective parallelization: 8.50 (times faster than compiling all shaders on one thread). Compare with number of workers: 12 - 0.708167
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display:                                               FPathTracingRG (compiled   24 times, average 7.56 sec, max 11.06 sec, min 4.67 sec)
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled    1 times, average 1.00 sec, max 1.00 sec, min 1.00 sec)
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS (compiled    1 times, average 0.93 sec, max 0.93 sec, min 0.93 sec)
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    1 times, average 0.80 sec, max 0.80 sec, min 0.80 sec)
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS (compiled  146 times, average 0.78 sec, max 1.69 sec, min 0.25 sec)
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display:                                               FPathTracingRG - 54.54% of total time (compiled   24 times, average 7.56 sec, max 11.06 sec, min 4.67 sec)
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS - 34.27% of total time (compiled  146 times, average 0.78 sec, max 1.69 sec, min 0.25 sec)
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display:                                               FHWRasterizeMS - 3.09% of total time (compiled   40 times, average 0.26 sec, max 0.32 sec, min 0.17 sec)
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display:                                               FHWRasterizeVS - 1.94% of total time (compiled   28 times, average 0.23 sec, max 0.31 sec, min 0.15 sec)
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display:                                 TVirtualTextureVSWorldHeight - 0.60% of total time (compiled    6 times, average 0.33 sec, max 1.20 sec, min 0.14 sec)
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: === Material stats ===
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Materials Translated:    154
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Material Total Translate Time: 0.08 s
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Material Translation Only: 0.05 s (64%)
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.12.05-18.45.27:903][212]LogShaderCompilers: Display: ================================================
+[2026.12.05-18.45.54:926][685]LogSlate: Could not load file for Slate resource: [../../../Engine/Plugins/VirtualProduction/AccumulationDOF/Resources/Icon128.png] file: [../../../Engine/Plugins/VirtualProduction/AccumulationDOF/Resources/Icon128.png]
+[2026.12.05-18.45.54:926][685]LogSlate: Could not load file for Slate resource: [../../../Engine/Plugins/Runtime/ActorLayerUtilities/Resources/Icon128.png] file: [../../../Engine/Plugins/Runtime/ActorLayerUtilities/Resources/Icon128.png]
+[2026.12.05-18.45.54:927][685]LogSlate: Could not load file for Slate resource: [../../../Engine/Plugins/VirtualProduction/ActorModifier/Resources/Icon128.png] file: [../../../Engine/Plugins/VirtualProduction/ActorModifier/Resources/Icon128.png]
+[2026.12.05-18.45.54:927][685]LogSlate: Could not load file for Slate resource: [../../../Engine/Plugins/VirtualProduction/ActorModifierCore/Resources/Icon128.png] file: [../../../Engine/Plugins/VirtualProduction/ActorModifierCore/Resources/Icon128.png]
+[2026.12.05-18.45.54:929][685]LogSlate: Could not load file for Slate resource: [../../../Engine/Plugins/MovieScene/ActorSequence/Resources/Icon128.png] file: [../../../Engine/Plugins/MovieScene/ActorSequence/Resources/Icon128.png]
+[2026.12.05-18.45.54:930][685]LogSlate: Could not load file for Slate resource: [../../../Engine/Plugins/Runtime/Analytics/Adjust/Resources/Icon128.png] file: [../../../Engine/Plugins/Runtime/Analytics/Adjust/Resources/Icon128.png]
+[2026.12.05-18.45.57:521][979]LogSlate: Could not load file for Slate resource: [../../../Engine/Plugins/AI/AISupport/Resources/Icon128.png] file: [../../../Engine/Plugins/AI/AISupport/Resources/Icon128.png]
+[2026.12.05-18.45.57:521][979]LogSlate: Could not load file for Slate resource: [../../../Engine/Plugins/Runtime/AndroidBackgroundService/Resources/Icon128.png] file: [../../../Engine/Plugins/Runtime/AndroidBackgroundService/Resources/Icon128.png]
+[2026.12.05-18.45.57:523][979]LogSlate: Could not load file for Slate resource: [../../../Engine/Plugins/Runtime/AnimationBudgetAllocator/Resources/Icon128.png] file: [../../../Engine/Plugins/Runtime/AnimationBudgetAllocator/Resources/Icon128.png]
+[2026.12.05-18.45.57:525][979]LogSlate: Could not load file for Slate resource: [../../../Engine/Plugins/Experimental/Animation/CurveExpression/Resources/Icon128.png] file: [../../../Engine/Plugins/Experimental/Animation/CurveExpression/Resources/Icon128.png]
+[2026.12.05-18.45.57:525][979]LogSlate: Could not load file for Slate resource: [../../../Engine/Plugins/Animation/AnimationData/Resources/Icon128.png] file: [../../../Engine/Plugins/Animation/AnimationData/Resources/Icon128.png]
+[2026.12.05-18.45.57:526][979]LogSlate: Could not load file for Slate resource: [../../../Engine/Plugins/Animation/GameplayInsights/Resources/Icon128.png] file: [../../../Engine/Plugins/Animation/GameplayInsights/Resources/Icon128.png]
+[2026.12.05-18.45.57:526][979]LogSlate: Could not load file for Slate resource: [../../../Engine/Plugins/Experimental/Animation/AnimationLayering/Resources/Icon128.png] file: [../../../Engine/Plugins/Experimental/Animation/AnimationLayering/Resources/Icon128.png]
+[2026.12.05-18.45.57:954][ 29]LogSlate: Could not load file for Slate resource: [../../../Engine/Plugins/MassInsights/Resources/Icon128.png] file: [../../../Engine/Plugins/MassInsights/Resources/Icon128.png]
+[2026.12.05-18.45.57:956][ 29]LogSlate: Could not load file for Slate resource: [../../../Engine/Plugins/AI/MassCrowd/Resources/Icon128.png] file: [../../../Engine/Plugins/AI/MassCrowd/Resources/Icon128.png]
+[2026.12.05-18.45.57:957][ 29]LogSlate: Could not load file for Slate resource: [../../../Engine/Plugins/Experimental/UAF/UAFMass/Resources/Icon128.png] file: [../../../Engine/Plugins/Experimental/UAF/UAFMass/Resources/Icon128.png]
+[2026.12.05-18.46.04:439][792]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2022.672852
+[2026.12.05-18.46.04:609][812]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.05-18.46.04:609][812]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2022.834961, Update Interval: 342.320618
+[2026.12.05-18.46.15:730][892]LogSlate: Window 'Message' being destroyed
+[2026.12.05-18.46.15:750][892]Message dialog closed, result: Cancel, title: Message, text: Plugin 'MassAI' is an experimental version. Epic does not recommend shipping projects with experimental plugins. APIs, features, and the plugin itself are subject to change or be removed without notice. Are you sure you want to enable the plugin?
+[2026.12.05-18.48.14:465][115]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.Character
+[2026.12.05-18.48.14:465][115]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.Character
+[2026.12.05-18.48.14:478][115]LogActorFactory: Actor Factory spawned Class /Script/Engine.Character as actor: Character /Temp/Untitled_1.Untitled_1:PersistentLevel.Character_0
+[2026.12.05-18.48.14:481][115]LogActorFactory: Actor Factory spawned Class /Script/Engine.Character as actor: Character /Temp/Untitled_1.Untitled_1:PersistentLevel.Character_0
+[2026.12.05-18.48.16:709][301]LogUObjectHash: Compacting FUObjectHashTables data took   0.50ms
+[2026.12.05-18.48.16:713][301]LogEditorActor: Deleted 0 Actors (0.072 secs)
+[2026.12.05-18.48.16:718][301]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.Character
+[2026.12.05-18.48.16:718][301]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.Character
+[2026.12.05-18.48.16:728][301]LogActorFactory: Actor Factory spawned Class /Script/Engine.Character as actor: Character /Temp/Untitled_1.Untitled_1:PersistentLevel.Character_1
+[2026.12.05-18.48.16:728][301]LogActorFactory: Actor Factory spawned Class /Script/Engine.Character as actor: Character /Temp/Untitled_1.Untitled_1:PersistentLevel.Character_1
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display: ================================================
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display: Total job queries 20,298, among them cache hits 3,969 (19.55%), DDC hits 14,336 (70.63%), Duplicates 1,684 (8.30%)
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display: Tracking 14,645 distinct input hashes that result in 13,606 distinct outputs (92.91%)
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display: RAM used: 197.41 MiB of 3.20 GiB budget. Usage: 6.02%
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display: Shaders Compiled: 309
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display: Jobs assigned 309, completed 309 (100%)
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display: Average time worker was idle: 213.99 s
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display: Time job spent in pending queue: average 14.16 s, longest 23.55 s
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display: Job execution time: average 5.49 s, max 17.73 s
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display: Job life time (pending + execution): average 19.65 s, max 26.08
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display: Shader code size: total 13.224 MiB, numShaders 313, average 43.262 KiB, min 2.98 KiB, max 360.525 KiB
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 39.96 s
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display: Jobs were issued in 88 batches (only local compilation was used), average 3.51 jobs/batch
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display: Average processing rate: 7.73 jobs/sec
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display: Total thread time: 333.191 s
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display: Total thread preprocess time: 292.693 s
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display: Percentage time preprocessing: 87.85%
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display: Effective parallelization: 8.34 (times faster than compiling all shaders on one thread). Compare with number of workers: 12 - 0.694810
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display:                                               FPathTracingRG (compiled   24 times, average 7.56 sec, max 11.06 sec, min 4.67 sec)
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled    1 times, average 1.00 sec, max 1.00 sec, min 1.00 sec)
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS (compiled    1 times, average 0.93 sec, max 0.93 sec, min 0.93 sec)
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    1 times, average 0.80 sec, max 0.80 sec, min 0.80 sec)
+[2026.12.05-18.48.27:903][323]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS (compiled  146 times, average 0.78 sec, max 1.69 sec, min 0.25 sec)
+[2026.12.05-18.48.27:904][323]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.05-18.48.27:904][323]LogShaderCompilers: Display:                                               FPathTracingRG - 54.48% of total time (compiled   24 times, average 7.56 sec, max 11.06 sec, min 4.67 sec)
+[2026.12.05-18.48.27:904][323]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS - 34.23% of total time (compiled  146 times, average 0.78 sec, max 1.69 sec, min 0.25 sec)
+[2026.12.05-18.48.27:904][323]LogShaderCompilers: Display:                                               FHWRasterizeMS - 3.09% of total time (compiled   40 times, average 0.26 sec, max 0.32 sec, min 0.17 sec)
+[2026.12.05-18.48.27:904][323]LogShaderCompilers: Display:                                               FHWRasterizeVS - 1.93% of total time (compiled   28 times, average 0.23 sec, max 0.31 sec, min 0.15 sec)
+[2026.12.05-18.48.27:904][323]LogShaderCompilers: Display:                                 TVirtualTextureVSWorldHeight - 0.60% of total time (compiled    6 times, average 0.33 sec, max 1.20 sec, min 0.14 sec)
+[2026.12.05-18.48.27:904][323]LogShaderCompilers: Display: === Material stats ===
+[2026.12.05-18.48.27:904][323]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.05-18.48.27:904][323]LogShaderCompilers: Display: Materials Translated:    154
+[2026.12.05-18.48.27:904][323]LogShaderCompilers: Display: Material Total Translate Time: 0.08 s
+[2026.12.05-18.48.27:904][323]LogShaderCompilers: Display: Material Translation Only: 0.05 s (64%)
+[2026.12.05-18.48.27:904][323]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.05-18.48.27:904][323]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.12.05-18.48.27:904][323]LogShaderCompilers: Display: ================================================
+[2026.12.05-18.50.53:761][864]LogSlate: Display: Synchronously lazy loading font file '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' with subface index 0 in Game thread.
+[2026.12.05-18.50.53:761][864]LogSlate: Display: Took 0.006174 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K) on Game thread.
+[2026.12.05-18.50.53:761][864]LogSlate: Display: Freetype font face in memory successfully created with synchronously loaded raw font file '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' subface 0 in Game thread.
+[2026.12.05-18.50.53:761][864]LogSlate: Display: Font face '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' subface index 0 successfully added to font face map in Game thread.
+[2026.12.05-18.50.59:649][484]LogPakFile: Initializing PakPlatformFile
+[2026.12.05-18.50.59:655][484]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.8/FeaturePacks/TP_FirstPerson.upack', mount point: 'root:/'
+[2026.12.05-18.50.59:655][484]LogPakFile: Initializing PakPlatformFile
+[2026.12.05-18.50.59:660][484]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.8/FeaturePacks/TP_FirstPersonBP.upack', mount point: 'root:/'
+[2026.12.05-18.50.59:660][484]LogPakFile: Initializing PakPlatformFile
+[2026.12.05-18.50.59:665][484]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.8/FeaturePacks/TP_HandheldARBP.upack', mount point: 'root:/'
+[2026.12.05-18.50.59:665][484]LogPakFile: Initializing PakPlatformFile
+[2026.12.05-18.50.59:671][484]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.8/FeaturePacks/TP_ThirdPerson.upack', mount point: 'root:/'
+[2026.12.05-18.50.59:671][484]LogPakFile: Initializing PakPlatformFile
+[2026.12.05-18.50.59:677][484]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.8/FeaturePacks/TP_ThirdPersonBP.upack', mount point: 'root:/'
+[2026.12.05-18.50.59:677][484]LogPakFile: Initializing PakPlatformFile
+[2026.12.05-18.50.59:683][484]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.8/FeaturePacks/TP_TopDown.upack', mount point: 'root:/'
+[2026.12.05-18.50.59:683][484]LogPakFile: Initializing PakPlatformFile
+[2026.12.05-18.50.59:688][484]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.8/FeaturePacks/TP_TopDownBP.upack', mount point: 'root:/'
+[2026.12.05-18.50.59:688][484]LogPakFile: Initializing PakPlatformFile
+[2026.12.05-18.50.59:692][484]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.8/FeaturePacks/TP_VehicleAdvBP.upack', mount point: 'root:/'
+[2026.12.05-18.50.59:693][484]LogPakFile: Initializing PakPlatformFile
+[2026.12.05-18.50.59:698][484]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.8/FeaturePacks/TP_VirtualRealityBP.upack', mount point: 'root:/'
+[2026.12.05-18.51.00:300][484]LogSlate: Display: Synchronously lazy loading font file '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' with subface index 0 in Game thread.
+[2026.12.05-18.51.00:301][484]LogSlate: Display: Took 0.004307 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' (158K) on Game thread.
+[2026.12.05-18.51.00:301][484]LogSlate: Display: Freetype font face in memory successfully created with synchronously loaded raw font file '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' subface 0 in Game thread.
+[2026.12.05-18.51.00:301][484]LogSlate: Display: Font face '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' subface index 0 successfully added to font face map in Game thread.
+[2026.12.05-18.51.04:936][846]LogStreaming: Display: FlushAsyncLoading(368): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.05-18.51.05:129][846]LogFactory: FactoryCreateFile: PackFactory with PackFactory (0 0 C:/Program Files/Epic Games/UE_5.8/FeaturePacks/TP_ThirdPersonBP.upack)
+[2026.12.05-18.51.05:169][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/ThirdPerson/Lvl_ThirdPerson.umap" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/ThirdPerson/Lvl_ThirdPerson.umap"
+[2026.12.05-18.51.05:175][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/ThirdPerson/MI_ThirdPersonColWay.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/ThirdPerson/MI_ThirdPersonColWay.uasset"
+[2026.12.05-18.51.05:180][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset"
+[2026.12.05-18.51.05:184][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/ThirdPerson/Blueprints/BP_ThirdPersonGameMode.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/ThirdPerson/Blueprints/BP_ThirdPersonGameMode.uasset"
+[2026.12.05-18.51.05:189][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.uasset"
+[2026.12.05-18.51.05:194][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/EU/X5MT1GOX9C5UUGZAKRVC3R.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/EU/X5MT1GOX9C5UUGZAKRVC3R.uasset"
+[2026.12.05-18.51.05:198][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/KL/UYSRPQ5SOYIFVLEQINPH31.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/KL/UYSRPQ5SOYIFVLEQINPH31.uasset"
+[2026.12.05-18.51.05:203][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/K3/79QZQ7KG2RXNWMD6RSPKUM.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/K3/79QZQ7KG2RXNWMD6RSPKUM.uasset"
+[2026.12.05-18.51.05:209][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/A/8N/4L4W0MLV9WFUGRTMUBLBOP.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/A/8N/4L4W0MLV9WFUGRTMUBLBOP.uasset"
+[2026.12.05-18.51.05:214][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/MV/2U2IE6JXO1320Q32RJQKSE.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/MV/2U2IE6JXO1320Q32RJQKSE.uasset"
+[2026.12.05-18.51.05:218][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/X5/JDOWWCJ7DZVSHT4Y29GQ4D.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/X5/JDOWWCJ7DZVSHT4Y29GQ4D.uasset"
+[2026.12.05-18.51.05:222][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/A/IP/MGVQPE8M923OBBJLZBI1PC.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/A/IP/MGVQPE8M923OBBJLZBI1PC.uasset"
+[2026.12.05-18.51.05:227][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/2/AM/9YGDW7FMEY1CZD31VUYO11.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/2/AM/9YGDW7FMEY1CZD31VUYO11.uasset"
+[2026.12.05-18.51.05:231][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/A/3J/Q8CQM512VVS7UZZW0KQRSV.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/A/3J/Q8CQM512VVS7UZZW0KQRSV.uasset"
+[2026.12.05-18.51.05:234][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/A/BN/LKN4IB4C3UPW62GHBEKTIW.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/A/BN/LKN4IB4C3UPW62GHBEKTIW.uasset"
+[2026.12.05-18.51.05:239][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/2/AX/QEPSHOMS1K2ANUR3LXWOJM.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/2/AX/QEPSHOMS1K2ANUR3LXWOJM.uasset"
+[2026.12.05-18.51.05:244][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/2/TV/DYUIEBPX2N8UFXT326WX2O.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/2/TV/DYUIEBPX2N8UFXT326WX2O.uasset"
+[2026.12.05-18.51.05:248][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/2/V0/9XTUAMN5S6UUCFB5K0ZGZM.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/2/V0/9XTUAMN5S6UUCFB5K0ZGZM.uasset"
+[2026.12.05-18.51.05:253][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/7/JD/OCW0UZT4ANZZD9YHEAOMAP.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/7/JD/OCW0UZT4ANZZD9YHEAOMAP.uasset"
+[2026.12.05-18.51.05:257][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/7/O7/IHUOIGG1MW1YZY097JJ8O7.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/7/O7/IHUOIGG1MW1YZY097JJ8O7.uasset"
+[2026.12.05-18.51.05:261][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/13/EPTYZCFZWXT7Z7XYKZ88XK.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/13/EPTYZCFZWXT7Z7XYKZ88XK.uasset"
+[2026.12.05-18.51.05:266][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/50/395Y4QE4IIEWI3KSE3SB6L.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/50/395Y4QE4IIEWI3KSE3SB6L.uasset"
+[2026.12.05-18.51.05:271][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/AY/KLCRMXKI9WR2P0GDY96C36.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/AY/KLCRMXKI9WR2P0GDY96C36.uasset"
+[2026.12.05-18.51.05:275][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/8U/VKFLMM0CV8ZCC0P3TQGTTM.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/8U/VKFLMM0CV8ZCC0P3TQGTTM.uasset"
+[2026.12.05-18.51.05:279][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/7/XU/RW3P9HUUCOCG5TL3TPG6XF.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/7/XU/RW3P9HUUCOCG5TL3TPG6XF.uasset"
+[2026.12.05-18.51.05:283][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/7/GV/W5DNM2FP1ON7VGU0C2BGMV.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/7/GV/W5DNM2FP1ON7VGU0C2BGMV.uasset"
+[2026.12.05-18.51.05:287][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/K5/NQBPXM7AM8N39CBW4ZT57P.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/K5/NQBPXM7AM8N39CBW4ZT57P.uasset"
+[2026.12.05-18.51.05:291][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/M3/6T1XG4EDG4ZEE1U9HMYL4C.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/M3/6T1XG4EDG4ZEE1U9HMYL4C.uasset"
+[2026.12.05-18.51.05:295][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/MG/EDRUPW3EOYDDSI6HNSIVT1.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/MG/EDRUPW3EOYDDSI6HNSIVT1.uasset"
+[2026.12.05-18.51.05:299][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/RI/R8L7GQXCHQGMMKBPTBJTNA.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/RI/R8L7GQXCHQGMMKBPTBJTNA.uasset"
+[2026.12.05-18.51.05:304][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/C5/3LNK9WKCBL4YVMWIBXQZ1I.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/C5/3LNK9WKCBL4YVMWIBXQZ1I.uasset"
+[2026.12.05-18.51.05:308][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/0N/NTRPN55OWWUSD03K29ZOSH.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/0N/NTRPN55OWWUSD03K29ZOSH.uasset"
+[2026.12.05-18.51.05:313][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/C/27/6ZCCZ1F7ZO6DM3C8OLVGTF.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/C/27/6ZCCZ1F7ZO6DM3C8OLVGTF.uasset"
+[2026.12.05-18.51.05:318][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/E2/L159AMTR83MORHTF2GEOKE.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/E2/L159AMTR83MORHTF2GEOKE.uasset"
+[2026.12.05-18.51.05:322][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/C/HY/Q7CPP7VHOXBAMAJI90W626.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/C/HY/Q7CPP7VHOXBAMAJI90W626.uasset"
+[2026.12.05-18.51.05:326][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/C/EE/HZ5WNBFZRJYQPUA6X8TVVT.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/C/EE/HZ5WNBFZRJYQPUA6X8TVVT.uasset"
+[2026.12.05-18.51.05:331][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/3C/KAT90QYQLFOHNMOF9BEDZK.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/3C/KAT90QYQLFOHNMOF9BEDZK.uasset"
+[2026.12.05-18.51.05:335][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/L5/790AP8RYBMX9YBLGTW6WE6.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/L5/790AP8RYBMX9YBLGTW6WE6.uasset"
+[2026.12.05-18.51.05:339][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/D3/XWEMBL7KZTNQP83W1KTMXE.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/D3/XWEMBL7KZTNQP83W1KTMXE.uasset"
+[2026.12.05-18.51.05:343][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/G9/77SUGCMHUBU5E7FP1DLCVD.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/G9/77SUGCMHUBU5E7FP1DLCVD.uasset"
+[2026.12.05-18.51.05:347][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/4/CQ/I205QOSSXONYWBP69RVMVA.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/4/CQ/I205QOSSXONYWBP69RVMVA.uasset"
+[2026.12.05-18.51.05:351][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/YB/C5UDZYKFL5M0YW62JXMPIZ.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/YB/C5UDZYKFL5M0YW62JXMPIZ.uasset"
+[2026.12.05-18.51.05:355][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/UK/OT5UOZ3WBJ9P30TU3DBDEK.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/UK/OT5UOZ3WBJ9P30TU3DBDEK.uasset"
+[2026.12.05-18.51.05:361][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/7A/C0UVMH95QVQO1KMTVK7MSB.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/7A/C0UVMH95QVQO1KMTVK7MSB.uasset"
+[2026.12.05-18.51.05:365][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/8I/HFL05AWIVBP8M8UXTV4H5K.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/8I/HFL05AWIVBP8M8UXTV4H5K.uasset"
+[2026.12.05-18.51.05:369][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/WI/FHUVUALB8C8XRJ0PY9XXTI.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/WI/FHUVUALB8C8XRJ0PY9XXTI.uasset"
+[2026.12.05-18.51.05:373][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/0N/1OONKTGJMLVBN21M6JE59I.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/0N/1OONKTGJMLVBN21M6JE59I.uasset"
+[2026.12.05-18.51.05:377][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/9/5G/29Z6AXUGZPZ0CXHLK2DICG.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/9/5G/29Z6AXUGZPZ0CXHLK2DICG.uasset"
+[2026.12.05-18.51.05:382][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/XM/SN8KJL01L24VVIYC52MNFR.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/XM/SN8KJL01L24VVIYC52MNFR.uasset"
+[2026.12.05-18.51.05:386][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/VS/XX060WNO6GEZU5BZQCLZPP.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/VS/XX060WNO6GEZU5BZQCLZPP.uasset"
+[2026.12.05-18.51.05:391][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/HN/XXZLD30WH49IXWEHJXSVAR.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/HN/XXZLD30WH49IXWEHJXSVAR.uasset"
+[2026.12.05-18.51.05:395][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/9/6V/AV0JKCFBVPU58UEBGB0GC0.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/9/6V/AV0JKCFBVPU58UEBGB0GC0.uasset"
+[2026.12.05-18.51.05:400][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/2F/XTDQUHCYJJV6JCH4OJSVLG.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/2F/XTDQUHCYJJV6JCH4OJSVLG.uasset"
+[2026.12.05-18.51.05:404][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/9/EE/OCR348BHEJWLHO72TR249H.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/9/EE/OCR348BHEJWLHO72TR249H.uasset"
+[2026.12.05-18.51.05:409][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/HX/PES0ONLF01PSQTJCC5USD2.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/HX/PES0ONLF01PSQTJCC5USD2.uasset"
+[2026.12.05-18.51.05:413][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/XH/SKCKQTQDTE8ZNW6C0FCBRO.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/XH/SKCKQTQDTE8ZNW6C0FCBRO.uasset"
+[2026.12.05-18.51.05:417][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/0L/IL99N1JAI1J4A2DFQBQL53.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/0L/IL99N1JAI1J4A2DFQBQL53.uasset"
+[2026.12.05-18.51.05:421][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/9/LX/1K6D4FIEJMOF50LSVJKFMP.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/9/LX/1K6D4FIEJMOF50LSVJKFMP.uasset"
+[2026.12.05-18.51.05:425][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/RX/297QBXCKTP06G7NIHIULK4.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/RX/297QBXCKTP06G7NIHIULK4.uasset"
+[2026.12.05-18.51.05:431][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalObjects__/ThirdPerson/Lvl_ThirdPerson/0/TQ/1UP2MCOIYXC0GTW985R4K0.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalObjects__/ThirdPerson/Lvl_ThirdPerson/0/TQ/1UP2MCOIYXC0GTW985R4K0.uasset"
+[2026.12.05-18.51.05:435][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/P1/LRQT09TOYHOXK9DY22EIKE.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/P1/LRQT09TOYHOXK9DY22EIKE.uasset"
+[2026.12.05-18.51.05:439][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/9/UM/1F7R5WQFM2D9KH7A94JFBU.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/9/UM/1F7R5WQFM2D9KH7A94JFBU.uasset"
+[2026.12.05-18.51.05:444][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/0/9R/UKIMD8EYGPZFS8OC6GX24A.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/0/9R/UKIMD8EYGPZFS8OC6GX24A.uasset"
+[2026.12.05-18.51.05:448][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/5/9M/BJR5SDQDQW7QDFFPNUUMNX.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/5/9M/BJR5SDQDQW7QDFFPNUUMNX.uasset"
+[2026.12.05-18.51.05:453][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/F/4G/TYFCMQ9MC435YW6FZBF5FS.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/F/4G/TYFCMQ9MC435YW6FZBF5FS.uasset"
+[2026.12.05-18.51.05:457][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/5/25/3IO0LF8AOO4YLSEAEN2JO1.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/5/25/3IO0LF8AOO4YLSEAEN2JO1.uasset"
+[2026.12.05-18.51.05:462][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalObjects__/ThirdPerson/Lvl_ThirdPerson/5/TX/O6OLZU4WSCI3YRJS922SWL.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalObjects__/ThirdPerson/Lvl_ThirdPerson/5/TX/O6OLZU4WSCI3YRJS922SWL.uasset"
+[2026.12.05-18.51.05:468][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/96/RFQP83S9K0LC7IW8CXS6C0.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/96/RFQP83S9K0LC7IW8CXS6C0.uasset"
+[2026.12.05-18.51.05:473][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/5/KG/ETKAO35ANVW90XFH3J8GJ2.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/5/KG/ETKAO35ANVW90XFH3J8GJ2.uasset"
+[2026.12.05-18.51.05:477][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/5/W9/ZAAGYIUQZ2W6WEO3HPXAX7.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/5/W9/ZAAGYIUQZ2W6WEO3HPXAX7.uasset"
+[2026.12.05-18.51.05:481][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/SS/QXUZ4IXFNKHCYFWERA1HQA.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/SS/QXUZ4IXFNKHCYFWERA1HQA.uasset"
+[2026.12.05-18.51.05:485][846]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/JR/W7S9610Y7RWELGF93FZYAE.uasset" to "C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/JR/W7S9610Y7RWELGF93FZYAE.uasset"
+[2026.12.05-18.51.05:485][846]LogPackFactory: Finished extracting 4 files (including 0 skipped, 0 errors).
+[2026.12.05-18.51.05:556][846]LogContentBrowser: Migrated 0 editor favorites to project favorites
+[2026.12.05-18.51.05:583][846]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.05-18.51.05:626][846]LogFileHelpers: Saving Package: /Game/ThirdPerson/MI_ThirdPersonColWay
+[2026.12.05-18.51.05:626][846]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ThirdPerson/MI_ThirdPersonColWay] ([1] browsable assets)...
+[2026.12.05-18.51.05:697][846]OBJ SavePackage:     Rendered thumbnail for [MaterialInstanceConstant /Game/ThirdPerson/MI_ThirdPersonColWay.MI_ThirdPersonColWay]
+[2026.12.05-18.51.05:697][846]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPerson/MI_ThirdPersonColWay]
+[2026.12.05-18.51.05:716][846]LogSavePackage: Moving output files for package: /Game/ThirdPerson/MI_ThirdPersonColWay
+[2026.12.05-18.51.05:716][846]LogSavePackage: Moving '../../../../../../Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Saved/MI_ThirdPersonColWay10AA67A844E495004AEDBBA328D7DC4A.tmp' to '../../../../../../Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/ThirdPerson/MI_ThirdPersonColWay.uasset'
+[2026.12.05-18.51.05:734][846]LogFileHelpers: InternalPromptForCheckoutAndSave took 150.979 ms
+[2026.12.05-18.51.06:715][846]LogContentValidation: Enabled validators:
+[2026.12.05-18.51.06:717][846]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.05-18.51.06:717][846]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.05-18.51.06:717][846]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.05-18.51.06:717][846]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.05-18.51.06:717][846]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.05-18.51.06:717][846]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.05-18.51.06:717][846]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.05-18.51.06:717][846]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.05-18.51.06:717][846]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.05-18.51.06:717][846]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.05-18.51.06:717][846]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.05-18.51.06:719][846]AssetCheck: /Game/ThirdPerson/MI_ThirdPersonColWay Validating asset
+[2026.12.05-18.51.06:719][846]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.05-18.51.06:719][846]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.05-18.51.06:719][846]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.05-18.51.06:719][846]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.05-18.51.06:719][846]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.05-18.51.06:719][846]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.05-18.51.06:719][846]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.05-18.51.06:719][846]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.05-18.51.06:719][846]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.05-18.51.06:719][846]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.05-18.51.06:807][846]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.05-18.51.20:318][122]LogRenderer: Ray Tracing PSO is not ready yet, using fallback.
+[2026.12.05-18.51.20:378][127]LogD3D12RHI: Creating RTPSO with 27 shaders (0 cached, 1 new) took 60.09 ms. Compile time 57.41 ms, link time 2.65 ms.
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display: ================================================
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display: Total job queries 20,303, among them cache hits 3,970 (19.55%), DDC hits 14,337 (70.62%), Duplicates 1,684 (8.29%)
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display: Tracking 14,649 distinct input hashes that result in 13,609 distinct outputs (92.90%)
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display: RAM used: 197.43 MiB of 3.20 GiB budget. Usage: 6.03%
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display: Shaders Compiled: 312
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display: Jobs assigned 312, completed 312 (100%)
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display: Average time worker was idle: 214.42 s
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display: Time job spent in pending queue: average 14.02 s, longest 23.55 s
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display: Job execution time: average 5.44 s, max 17.73 s
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display: Job life time (pending + execution): average 19.47 s, max 26.08
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display: Shader code size: total 13.245 MiB, numShaders 316, average 42.922 KiB, min 2.98 KiB, max 360.525 KiB
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 40.61 s
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display: Jobs were issued in 91 batches (only local compilation was used), average 3.43 jobs/batch
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display: Average processing rate: 7.68 jobs/sec
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display: Total thread time: 333.848 s
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display: Total thread preprocess time: 292.746 s
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display: Percentage time preprocessing: 87.69%
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display: Effective parallelization: 8.22 (times faster than compiling all shaders on one thread). Compare with number of workers: 12 - 0.685139
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display:                                               FPathTracingRG (compiled   24 times, average 7.56 sec, max 11.06 sec, min 4.67 sec)
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS (compiled    1 times, average 0.93 sec, max 0.93 sec, min 0.93 sec)
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    1 times, average 0.80 sec, max 0.80 sec, min 0.80 sec)
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS (compiled  146 times, average 0.78 sec, max 1.69 sec, min 0.25 sec)
+[2026.12.05-18.51.27:907][932]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled    2 times, average 0.71 sec, max 1.00 sec, min 0.43 sec)
+[2026.12.05-18.51.27:909][932]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.05-18.51.27:909][932]LogShaderCompilers: Display:                                               FPathTracingRG - 54.37% of total time (compiled   24 times, average 7.56 sec, max 11.06 sec, min 4.67 sec)
+[2026.12.05-18.51.27:909][932]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS - 34.17% of total time (compiled  146 times, average 0.78 sec, max 1.69 sec, min 0.25 sec)
+[2026.12.05-18.51.27:909][932]LogShaderCompilers: Display:                                               FHWRasterizeMS - 3.08% of total time (compiled   40 times, average 0.26 sec, max 0.32 sec, min 0.17 sec)
+[2026.12.05-18.51.27:909][932]LogShaderCompilers: Display:                                               FHWRasterizeVS - 1.93% of total time (compiled   28 times, average 0.23 sec, max 0.31 sec, min 0.15 sec)
+[2026.12.05-18.51.27:909][932]LogShaderCompilers: Display:                                 TVirtualTextureVSWorldHeight - 0.60% of total time (compiled    6 times, average 0.33 sec, max 1.20 sec, min 0.14 sec)
+[2026.12.05-18.51.27:909][932]LogShaderCompilers: Display: === Material stats ===
+[2026.12.05-18.51.27:909][932]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.05-18.51.27:909][932]LogShaderCompilers: Display: Materials Translated:    156
+[2026.12.05-18.51.27:909][932]LogShaderCompilers: Display: Material Total Translate Time: 0.08 s
+[2026.12.05-18.51.27:909][932]LogShaderCompilers: Display: Material Translation Only: 0.05 s (64%)
+[2026.12.05-18.51.27:909][932]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.05-18.51.27:909][932]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.12.05-18.51.27:909][932]LogShaderCompilers: Display: ================================================
+[2026.12.05-18.51.33:496][372]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter_C
+[2026.12.05-18.51.33:497][372]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter_C
+[2026.12.05-18.51.33:533][372]LogActorFactory: Actor Factory spawned Blueprint /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter as actor: BP_ThirdPersonCharacter_C /Temp/Untitled_1.Untitled_1:PersistentLevel.BP_ThirdPersonCharacter_C_0
+[2026.12.05-18.51.33:542][372]LogActorFactory: Actor Factory spawned Blueprint /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter as actor: BP_ThirdPersonCharacter_C /Temp/Untitled_1.Untitled_1:PersistentLevel.BP_ThirdPersonCharacter_C_0
+[2026.12.05-18.51.33:548][372]LogActorFactory: Loading ActorFactory Class /Script/Engine.LevelInstance
+[2026.12.05-18.51.34:561][451]LogRenderer: Ray Tracing PSO is not ready yet, using fallback.
+[2026.12.05-18.51.34:613][452]LogUObjectHash: Compacting FUObjectHashTables data took   0.59ms
+[2026.12.05-18.51.34:640][452]LogD3D12RHI: Creating RTPSO with 28 shaders (0 cached, 1 new) took 78.83 ms. Compile time 77.32 ms, link time 1.50 ms.
+[2026.12.05-18.51.34:652][452]LogEditorActor: Deleted 0 Actors (0.078 secs)
+[2026.12.05-18.51.34:657][452]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter_C
+[2026.12.05-18.51.34:658][452]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter_C
+[2026.12.05-18.51.34:662][452]LogActorFactory: Actor Factory spawned Blueprint /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter as actor: BP_ThirdPersonCharacter_C /Temp/Untitled_1.Untitled_1:PersistentLevel.BP_ThirdPersonCharacter_C_1
+[2026.12.05-18.51.34:665][452]LogActorFactory: Actor Factory spawned Blueprint /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter as actor: BP_ThirdPersonCharacter_C /Temp/Untitled_1.Untitled_1:PersistentLevel.BP_ThirdPersonCharacter_C_1
+[2026.12.05-18.51.37:817][750]Cmd: DELETE
+[2026.12.05-18.51.37:817][750]Cmd: ACTOR DELETE
+[2026.12.05-18.51.37:853][750]LogEditorActor: Deleted Actor: Character
+[2026.12.05-18.51.37:874][750]LogUObjectHash: Compacting FUObjectHashTables data took   0.43ms
+[2026.12.05-18.51.37:877][750]LogEditorActor: Deleted 1 Actors (0.042 secs)
+[2026.12.05-18.51.40:442][ 54]LogSlate: Window 'Add Content to the Project' being destroyed
+[2026.12.05-18.52.36:074][522]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2414.294922
+[2026.12.05-18.52.37:004][525]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.05-18.52.37:004][525]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2414.891846, Update Interval: 300.261841
+[2026.12.05-18.53.55:048][847]Cmd: DELETE
+[2026.12.05-18.53.55:048][847]Cmd: ACTOR DELETE
+[2026.12.05-18.53.55:051][847]LogEditorActor: Deleted Actor: BP_ThirdPersonCharacter_C
+[2026.12.05-18.53.55:085][847]LogUObjectHash: Compacting FUObjectHashTables data took   0.44ms
+[2026.12.05-18.53.55:089][847]LogEditorActor: Deleted 1 Actors (0.040 secs)
+[2026.12.05-18.54.07:655][258]LogRenderer: Ray Tracing PSO is not ready yet, using fallback.
+[2026.12.05-18.54.07:716][262]LogD3D12RHI: Creating RTPSO with 29 shaders (0 cached, 1 new) took 60.82 ms. Compile time 58.92 ms, link time 1.88 ms.
+[2026.12.05-18.54.11:121][616]LogStreaming: Display: FlushAsyncLoading(376): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.05-18.54.11:251][620]LogActorFactory: Actor Factory attempting to spawn SkeletalMesh /Game/Characters/Mannequins/Meshes/SKM_Manny_Simple.SKM_Manny_Simple
+[2026.12.05-18.54.11:251][620]LogActorFactory: Actor Factory attempting to spawn SkeletalMesh /Game/Characters/Mannequins/Meshes/SKM_Manny_Simple.SKM_Manny_Simple
+[2026.12.05-18.54.11:252][620]LogActorFactory: Actor Factory spawned SkeletalMesh /Game/Characters/Mannequins/Meshes/SKM_Manny_Simple.SKM_Manny_Simple as actor: SkeletalMeshActor /Temp/Untitled_1.Untitled_1:PersistentLevel.SkeletalMeshActor_0
+[2026.12.05-18.54.11:256][620]LogActorFactory: Actor Factory spawned SkeletalMesh /Game/Characters/Mannequins/Meshes/SKM_Manny_Simple.SKM_Manny_Simple as actor: SkeletalMeshActor /Temp/Untitled_1.Untitled_1:PersistentLevel.SkeletalMeshActor_0
+[2026.12.05-18.54.12:266][707]LogUObjectHash: Compacting FUObjectHashTables data took   0.26ms
+[2026.12.05-18.54.12:270][707]LogEditorActor: Deleted 0 Actors (0.025 secs)
+[2026.12.05-18.54.12:280][707]LogActorFactory: Actor Factory attempting to spawn SkeletalMesh /Game/Characters/Mannequins/Meshes/SKM_Manny_Simple.SKM_Manny_Simple
+[2026.12.05-18.54.12:280][707]LogActorFactory: Actor Factory attempting to spawn SkeletalMesh /Game/Characters/Mannequins/Meshes/SKM_Manny_Simple.SKM_Manny_Simple
+[2026.12.05-18.54.12:283][707]LogActorFactory: Actor Factory spawned SkeletalMesh /Game/Characters/Mannequins/Meshes/SKM_Manny_Simple.SKM_Manny_Simple as actor: SkeletalMeshActor /Temp/Untitled_1.Untitled_1:PersistentLevel.SkeletalMeshActor_1
+[2026.12.05-18.54.12:284][707]LogActorFactory: Actor Factory spawned SkeletalMesh /Game/Characters/Mannequins/Meshes/SKM_Manny_Simple.SKM_Manny_Simple as actor: SkeletalMeshActor /Temp/Untitled_1.Untitled_1:PersistentLevel.SkeletalMeshActor_1
+[2026.12.05-18.54.12:563][726]LogRenderer: Ray Tracing PSO is not ready yet, using fallback.
+[2026.12.05-18.54.12:649][733]LogD3D12RHI: Creating RTPSO with 30 shaders (0 cached, 1 new) took 85.01 ms. Compile time 82.12 ms, link time 2.88 ms.
+[2026.12.05-18.54.22:628][913]Cmd: DELETE
+[2026.12.05-18.54.22:628][913]Cmd: ACTOR DELETE
+[2026.12.05-18.54.22:629][913]LogEditorActor: Deleted Actor: SkeletalMeshActor
+[2026.12.05-18.54.22:650][913]LogUObjectHash: Compacting FUObjectHashTables data took   0.22ms
+[2026.12.05-18.54.22:652][913]LogEditorActor: Deleted 1 Actors (0.024 secs)
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: ================================================
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Total job queries 20,350, among them cache hits 3,973 (19.52%), DDC hits 14,339 (70.46%), Duplicates 1,684 (8.28%)
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Tracking 14,693 distinct input hashes that result in 13,639 distinct outputs (92.83%)
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: RAM used: 197.64 MiB of 3.20 GiB budget. Usage: 6.03%
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Shaders Compiled: 354
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Jobs assigned 354, completed 354 (100%)
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Average time worker was idle: 246.63 s
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Time job spent in pending queue: average 12.37 s, longest 23.55 s
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Job execution time: average 4.86 s, max 17.73 s
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Job life time (pending + execution): average 17.23 s, max 26.08
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Shader code size: total 13.593 MiB, numShaders 363, average 38.345 KiB, min 2.98 KiB, max 360.525 KiB
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 47.13 s
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Jobs were issued in 133 batches (only local compilation was used), average 2.66 jobs/batch
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Average processing rate: 7.51 jobs/sec
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Total thread time: 346.514 s
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Total thread preprocess time: 293.361 s
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Percentage time preprocessing: 84.66%
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Effective parallelization: 7.35 (times faster than compiling all shaders on one thread). Compare with number of workers: 12 - 0.612647
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display:                                               FPathTracingRG (compiled   24 times, average 7.56 sec, max 11.06 sec, min 4.67 sec)
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS (compiled    1 times, average 0.93 sec, max 0.93 sec, min 0.93 sec)
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader (compiled    2 times, average 0.85 sec, max 0.87 sec, min 0.83 sec)
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    1 times, average 0.80 sec, max 0.80 sec, min 0.80 sec)
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS (compiled  146 times, average 0.78 sec, max 1.69 sec, min 0.25 sec)
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display:                                               FPathTracingRG - 52.39% of total time (compiled   24 times, average 7.56 sec, max 11.06 sec, min 4.67 sec)
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS - 32.92% of total time (compiled  146 times, average 0.78 sec, max 1.69 sec, min 0.25 sec)
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display:                                               FHWRasterizeMS - 2.97% of total time (compiled   40 times, average 0.26 sec, max 0.32 sec, min 0.17 sec)
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display:                                               FHWRasterizeVS - 1.86% of total time (compiled   28 times, average 0.23 sec, max 0.31 sec, min 0.15 sec)
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 1.08% of total time (compiled    6 times, average 0.63 sec, max 1.00 sec, min 0.43 sec)
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: === Material stats ===
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Materials Translated:    158
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Material Total Translate Time: 0.09 s
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Material Translation Only: 0.06 s (66%)
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.12.05-18.54.27:912][542]LogShaderCompilers: Display: ================================================
+[2026.12.05-18.54.30:981][877]LogAssetEditorSubsystem: Opening Asset editor for SkeletalMesh /Game/Characters/Mannequins/Meshes/SKM_Manny_Simple.SKM_Manny_Simple
+[2026.12.05-18.54.30:996][877]LogModuleManager: InternalLoadLibrary: 'SkeletonEditor' ('C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/Win64/UnrealEditor-SkeletonEditor.dll')
+[2026.12.05-18.54.31:005][877]LogStreaming: Display: FlushAsyncLoading(377): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.05-18.54.31:080][877]LogStaticMesh: Display: Building static mesh Floor_Mesh (Required Memory Estimate: 0.022237 MB)...
+[2026.12.05-18.54.31:092][877]LogStaticMesh: Display: Building static mesh Sphere_inversenormals (Required Memory Estimate: 1.522745 MB)...
+[2026.12.05-18.54.31:103][877]LogStaticMesh: Built static mesh [0.02s] /Engine/EditorMeshes/AssetViewer/Floor_Mesh.Floor_Mesh
+[2026.12.05-18.54.31:104][877]LogStaticMesh: Built static mesh [0.01s] /Engine/EditorMeshes/AssetViewer/Sphere_inversenormals.Sphere_inversenormals
+[2026.12.05-18.54.31:175][877]LogAudio: Display: Creating Audio Device:                 Id: 2, Scope: Unique, Realtime: True
+[2026.12.05-18.54.31:175][877]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.05-18.54.31:175][877]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.05-18.54.31:175][877]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.05-18.54.31:175][877]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.05-18.54.31:175][877]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.05-18.54.31:175][877]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.05-18.54.31:175][877]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.05-18.54.31:175][877]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.05-18.54.31:175][877]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.05-18.54.31:175][877]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.05-18.54.31:175][877]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.05-18.54.31:175][877]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.05-18.54.31:175][877]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.05-18.54.31:183][877]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Headset Earphone (CORSAIR VIRTUOSO MAX WIRELESS FOR XBOX Gaming Headset)'
+[2026.12.05-18.54.31:184][877]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Headset Microphone (CORSAIR VIRTUOSO MAX WIRELESS FOR XBOX Gaming Headset)'
+[2026.12.05-18.54.31:186][877]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Headset Earphone (CORSAIR VIRTUOSO MAX WIRELESS FOR XBOX Gaming Headset)'
+[2026.12.05-18.54.31:187][877]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Headset Microphone (CORSAIR VIRTUOSO MAX WIRELESS FOR XBOX Gaming Headset)'
+[2026.12.05-18.54.31:188][877]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Headset Earphone (CORSAIR VIRTUOSO MAX WIRELESS FOR XBOX Gaming Headset)'
+[2026.12.05-18.54.31:189][877]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Headset Microphone (CORSAIR VIRTUOSO MAX WIRELESS FOR XBOX Gaming Headset)'
+[2026.12.05-18.54.31:234][877]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.05-18.54.31:234][877]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.05-18.54.31:236][877]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.05-18.54.31:241][877]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.05-18.54.31:241][877]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.05-18.54.31:242][877]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.05-18.54.31:248][877]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.05-18.54.31:248][877]LogAudioMixer: Display: Using Audio Hardware Device Headset Earphone (CORSAIR VIRTUOSO MAX WIRELESS FOR XBOX Gaming Headset)
+[2026.12.05-18.54.31:248][877]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.05-18.54.31:248][877]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.05-18.54.31:248][877]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.05-18.54.31:249][877]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=2
+[2026.12.05-18.54.31:250][877]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=2
+[2026.12.05-18.54.31:252][877]LogInit: FAudioDevice initialized with ID 2.
+[2026.12.05-18.54.31:252][877]LogAudio: Display: Audio Device (ID: 2) registered with world 'World_10'.
+[2026.12.05-18.54.31:252][877]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 2
+[2026.12.05-18.54.31:266][877]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_10:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.12.05-18.54.31:278][877]LogModuleManager: InternalLoadLibrary: 'PinnedCommandList' ('C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/Win64/UnrealEditor-PinnedCommandList.dll')
+[2026.12.05-18.54.32:288][877]LogStreaming: Display: FlushAsyncLoading(386): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.05-18.54.33:615][925]LogRenderer: Ray Tracing PSO is not ready yet, using fallback.
+[2026.12.05-18.54.33:696][926]LogD3D12RHI: Creating RTPSO with 32 shaders (0 cached, 2 new) took 80.85 ms. Compile time 78.48 ms, link time 2.36 ms.
+[2026.12.05-18.55.18:049][ 17]LogContentBrowser: Deferred new asset folder creation: NewFolder
+[2026.12.05-18.55.18:056][ 17]LogContentBrowser: Creating deferred item: NewFolder
+[2026.12.05-18.55.18:066][ 18]LogContentBrowser: Renaming the item being created (Deferred Item: NewFolder).
+[2026.12.05-18.55.30:548][489]LogContentBrowser: Attempting asset rename: NewFolder -> Actors
+[2026.12.05-18.55.30:551][489]LogContentBrowser: End creating deferred item NewFolder
+[2026.12.05-18.55.38:913][381]LogEditorClassViewer: Warning: Class /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftTexture has parent /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftResource, but this parent is not found. The Class will not be shown in ClassViewer.
+[2026.12.05-18.55.38:913][381]LogEditorClassViewer: Warning: Class /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftMaterial has parent /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftResource, but this parent is not found. The Class will not be shown in ClassViewer.
+[2026.12.05-18.55.38:913][381]LogEditorClassViewer: Warning: Class /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftInputAction has parent /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftResource, but this parent is not found. The Class will not be shown in ClassViewer.
+[2026.12.05-18.55.38:913][381]LogEditorClassViewer: Warning: Class /Script/ModelViewViewModelBlueprint.MVVMK2Node_MakeBrushFromSoftTexture has parent /Script/ModelViewViewModelBlueprint.MVVMK2Node_MakeBrushFromSoftResource, but this parent is not found. The Class will not be shown in ClassViewer.
+[2026.12.05-18.55.38:913][381]LogEditorClassViewer: Warning: Class /Script/ModelViewViewModelBlueprint.MVVMK2Node_MakeBrushFromSoftMaterial has parent /Script/ModelViewViewModelBlueprint.MVVMK2Node_MakeBrushFromSoftResource, but this parent is not found. The Class will not be shown in ClassViewer.
+[2026.12.05-18.55.45:193][381]LogSlate: Window 'Pick Parent Class' being destroyed
+[2026.12.05-18.55.45:213][381]LogContentBrowser: Deferred new asset file creation: NewBlueprint
+[2026.12.05-18.55.45:222][381]LogContentBrowser: Creating deferred item: NewBlueprint
+[2026.12.05-18.55.45:240][383]LogContentBrowser: Renaming the item being created (Deferred Item: NewBlueprint).
+[2026.12.05-18.55.56:642][740]LogContentBrowser: Attempting asset rename: NewBlueprint -> BP_MannyVisual
+[2026.12.05-18.55.56:659][740]LogContentBrowser: End creating deferred item NewBlueprint
+[2026.12.05-18.56.00:968][240]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Actors/BP_MannyVisual.BP_MannyVisual
+[2026.12.05-18.56.01:048][240]LogStreaming: Display: FlushAsyncLoading(388): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.05-18.56.01:259][240]LogTexture: Display: Building texture TwoD: /PCG/BP_Elements/Resources/Textures/T_BlackLinearFloat.T_BlackLinearFloat (RGBA16F, 8x8 x1x1x1) (Required Memory Estimate: 1.002514 MB), EncodeSpeed: Fast
+[2026.12.05-18.56.01:259][240]LogTexture: Display: Building texture TwoD: /PCG/BP_Elements/Resources/MaterialsAndRTs/DebugMaterials/debugFrame.debugFrame (TFO_AutoDXT, 256x256 x1x1x1) (Required Memory Estimate: 11.333209 MB), EncodeSpeed: Fast
+[2026.12.05-18.56.03:011][240]LogStaticMesh: Display: Building static mesh PhAT_FloorBox (Required Memory Estimate: 0.024887 MB)...
+[2026.12.05-18.56.03:012][240]LogStaticMesh: Built static mesh [0.00s] /Engine/EditorMeshes/PhAT_FloorBox.PhAT_FloorBox
+[2026.12.05-18.57.11:661][701]LogBlueprint: Compiling Blueprint '/Game/Actors/BP_MannyVisual.BP_MannyVisual'
+[2026.12.05-18.57.11:756][701]LogUObjectHash: Compacting FUObjectHashTables data took   1.17ms
+[2026.12.05-18.57.14:757][992]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.05-18.57.14:809][992]LogFileHelpers: Saving Package: /Game/Actors/BP_MannyVisual
+[2026.12.05-18.57.14:809][992]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Actors/BP_MannyVisual] ([2] browsable assets)...
+[2026.12.05-18.57.14:816][992]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/Actors/BP_MannyVisual.BP_MannyVisual]
+[2026.12.05-18.57.14:816][992]OBJ SavePackage: Finished generating thumbnails for package [/Game/Actors/BP_MannyVisual]
+[2026.12.05-18.57.14:829][992]LogSavePackage: Moving output files for package: /Game/Actors/BP_MannyVisual
+[2026.12.05-18.57.14:830][992]LogSavePackage: Moving '../../../../../../Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Saved/BP_MannyVisualC0D230DA4AF39B5FDFB9E8BD7A881B5C.tmp' to '../../../../../../Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/Actors/BP_MannyVisual.uasset'
+[2026.12.05-18.57.14:853][992]LogFileHelpers: InternalPromptForCheckoutAndSave took 95.936 ms (total: 246.915 ms)
+[2026.12.05-18.57.14:902][992]LogContentValidation: Enabled validators:
+[2026.12.05-18.57.14:902][992]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.05-18.57.14:902][992]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.05-18.57.14:902][992]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.05-18.57.14:902][992]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.05-18.57.14:902][992]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.05-18.57.14:902][992]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.05-18.57.14:902][992]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.05-18.57.14:902][992]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.05-18.57.14:902][992]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.05-18.57.14:902][992]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.05-18.57.14:902][992]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.05-18.57.14:902][992]AssetCheck: /Game/Actors/BP_MannyVisual Validating asset
+[2026.12.05-18.57.14:902][992]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.05-18.57.14:902][992]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.05-18.57.14:902][992]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.05-18.57.14:902][992]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.05-18.57.14:902][992]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.05-18.57.14:902][992]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.05-18.57.14:902][992]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.05-18.57.14:902][992]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.05-18.57.14:902][992]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.05-18.57.14:902][992]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.05-18.57.14:925][992]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.05-18.57.17:312][240]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.05-18.57.17:368][240]LogFileHelpers: Saving Package: /Game/Actors/BP_MannyVisual
+[2026.12.05-18.57.17:368][240]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Actors/BP_MannyVisual] ([2] browsable assets)...
+[2026.12.05-18.57.17:368][240]OBJ SavePackage: Finished generating thumbnails for package [/Game/Actors/BP_MannyVisual]
+[2026.12.05-18.57.17:379][240]LogSavePackage: Moving output files for package: /Game/Actors/BP_MannyVisual
+[2026.12.05-18.57.17:380][240]LogSavePackage: Moving '../../../../../../Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Saved/BP_MannyVisual01671E884C38FD489B1416BEEFD25F2B.tmp' to '../../../../../../Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/Actors/BP_MannyVisual.uasset'
+[2026.12.05-18.57.17:392][240]LogFileHelpers: InternalPromptForCheckoutAndSave took 80.464 ms (total: 327.380 ms)
+[2026.12.05-18.57.17:448][240]LogContentValidation: Enabled validators:
+[2026.12.05-18.57.17:448][240]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.05-18.57.17:448][240]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.05-18.57.17:448][240]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.05-18.57.17:448][240]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.05-18.57.17:448][240]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.05-18.57.17:448][240]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.05-18.57.17:448][240]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.05-18.57.17:448][240]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.05-18.57.17:448][240]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.05-18.57.17:448][240]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.05-18.57.17:448][240]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.05-18.57.17:448][240]AssetCheck: /Game/Actors/BP_MannyVisual Validating asset
+[2026.12.05-18.57.17:448][240]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.05-18.57.17:448][240]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.05-18.57.17:448][240]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.05-18.57.17:448][240]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.05-18.57.17:448][240]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.05-18.57.17:448][240]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.05-18.57.17:449][240]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.05-18.57.17:449][240]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.05-18.57.17:449][240]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.05-18.57.17:449][240]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display: ================================================
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display: Total job queries 20,361, among them cache hits 3,974 (19.52%), DDC hits 14,339 (70.42%), Duplicates 1,684 (8.27%)
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display: Tracking 14,703 distinct input hashes that result in 13,645 distinct outputs (92.80%)
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display: RAM used: 197.69 MiB of 3.20 GiB budget. Usage: 6.03%
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display: Shaders Compiled: 364
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display: Jobs assigned 364, completed 364 (100%)
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display: Average time worker was idle: 229.37 s
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display: Time job spent in pending queue: average 12.03 s, longest 23.55 s
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display: Job execution time: average 4.75 s, max 17.73 s
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display: Job life time (pending + execution): average 16.78 s, max 26.08
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display: Shader code size: total 13.678 MiB, numShaders 373, average 37.551 KiB, min 2.98 KiB, max 360.525 KiB
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 48.33 s
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display: Jobs were issued in 143 batches (only local compilation was used), average 2.55 jobs/batch
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display: Average processing rate: 7.53 jobs/sec
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display: Total thread time: 349.653 s
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display: Total thread preprocess time: 293.514 s
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display: Percentage time preprocessing: 83.94%
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display: Effective parallelization: 7.23 (times faster than compiling all shaders on one thread). Compare with number of workers: 12 - 0.602860
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display:                                               FPathTracingRG (compiled   24 times, average 7.56 sec, max 11.06 sec, min 4.67 sec)
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS (compiled    1 times, average 0.93 sec, max 0.93 sec, min 0.93 sec)
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader (compiled    2 times, average 0.85 sec, max 0.87 sec, min 0.83 sec)
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    1 times, average 0.80 sec, max 0.80 sec, min 0.80 sec)
+[2026.12.05-18.57.27:917][379]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS (compiled  146 times, average 0.78 sec, max 1.69 sec, min 0.25 sec)
+[2026.12.05-18.57.27:918][379]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.05-18.57.27:918][379]LogShaderCompilers: Display:                                               FPathTracingRG - 51.92% of total time (compiled   24 times, average 7.56 sec, max 11.06 sec, min 4.67 sec)
+[2026.12.05-18.57.27:918][379]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS - 32.62% of total time (compiled  146 times, average 0.78 sec, max 1.69 sec, min 0.25 sec)
+[2026.12.05-18.57.27:918][379]LogShaderCompilers: Display:                                               FHWRasterizeMS - 2.94% of total time (compiled   40 times, average 0.26 sec, max 0.32 sec, min 0.17 sec)
+[2026.12.05-18.57.27:918][379]LogShaderCompilers: Display:                                               FHWRasterizeVS - 1.84% of total time (compiled   28 times, average 0.23 sec, max 0.31 sec, min 0.15 sec)
+[2026.12.05-18.57.27:918][379]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 1.46% of total time (compiled    8 times, average 0.64 sec, max 1.00 sec, min 0.43 sec)
+[2026.12.05-18.57.27:918][379]LogShaderCompilers: Display: === Material stats ===
+[2026.12.05-18.57.27:918][379]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.05-18.57.27:918][379]LogShaderCompilers: Display: Materials Translated:    170
+[2026.12.05-18.57.27:918][379]LogShaderCompilers: Display: Material Total Translate Time: 0.10 s
+[2026.12.05-18.57.27:918][379]LogShaderCompilers: Display: Material Translation Only: 0.06 s (63%)
+[2026.12.05-18.57.27:918][379]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.05-18.57.27:918][379]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.12.05-18.57.27:918][379]LogShaderCompilers: Display: ================================================
+[2026.12.05-18.57.45:027][370]LogUObjectHash: Compacting FUObjectHashTables data took   1.00ms
+[2026.12.05-18.57.45:031][370]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Temp/Untitled_1] ([1] browsable assets)...
+[2026.12.05-18.57.45:031][370]OBJ SavePackage: Finished generating thumbnails for package [/Temp/Untitled_1]
+[2026.12.05-18.57.45:047][370]LogSavePackage: Moving output files for package: /Temp/Autosaves/Temp/Untitled_1_Auto1
+[2026.12.05-18.57.45:048][370]LogSavePackage: Moving '../../../../../../Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Saved/Untitled_1_Auto1BF06917A49F4AF74F27F62ADBB47A744.tmp' to '../../../../../../Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Saved/Autosaves/Temp/Untitled_1_Auto1.umap'
+[2026.12.05-18.57.45:049][370]LogFileHelpers: Editor autosave (incl. external actors) for '/Temp/Untitled_1' took 0.051
+[2026.12.05-18.57.45:049][370]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.051
+[2026.12.05-18.57.52:722][241]LogUObjectHash: Compacting FUObjectHashTables data took   0.46ms
+[2026.12.05-18.57.52:725][241]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.05-18.58.02:400][241]LogContentBrowser: Deferred new asset folder creation: NewFolder
+[2026.12.05-18.58.02:405][241]LogContentBrowser: Creating deferred item: NewFolder
+[2026.12.05-18.58.02:418][241]LogContentBrowser: Renaming the item being created (Deferred Item: NewFolder).
+[2026.12.05-18.58.08:241][241]LogContentBrowser: Attempting asset rename: NewFolder -> Levels
+[2026.12.05-18.58.08:241][241]LogContentBrowser: End creating deferred item NewFolder
+[2026.12.05-18.58.08:313][241]LogSlate: Window 'Save Level As' being destroyed
+[2026.12.05-18.58.08:329][241]LogFileHelpers: Saving Map: /Temp/Untitled_1
+[2026.12.05-18.58.08:330][241]LogModuleManager: InternalLoadLibrary: 'HierarchicalLODUtilities' ('C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/Win64/UnrealEditor-HierarchicalLODUtilities.dll')
+[2026.12.05-18.58.08:338][241]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Demo] ([1] browsable assets)...
+[2026.12.05-18.58.08:338][241]OBJ SavePackage: Finished generating thumbnails for package [/Game/Demo]
+[2026.12.05-18.58.08:381][241]LogUObjectHash: Compacting FUObjectHashTables data took   0.46ms
+[2026.12.05-18.58.08:392][241]LogSavePackage: Moving output files for package: /Game/Demo
+[2026.12.05-18.58.08:392][241]LogSavePackage: Moving '../../../../../../Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Saved/DemoBA3D548940F0F69B4C67D9B8834A9BC7.tmp' to '../../../../../../Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/Demo.umap'
+[2026.12.05-18.58.08:408][241]LogFileHelpers: InternalPromptForCheckoutAndSave took 15.6 sec (total: 16.0 sec)
+[2026.12.05-18.58.08:469][241]LogContentValidation: Enabled validators:
+[2026.12.05-18.58.08:469][241]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.05-18.58.08:469][241]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.05-18.58.08:469][241]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.05-18.58.08:469][241]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.05-18.58.08:469][241]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.05-18.58.08:470][241]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.05-18.58.08:470][241]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.05-18.58.08:470][241]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.05-18.58.08:470][241]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.05-18.58.08:470][241]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.05-18.58.08:470][241]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.05-18.58.08:470][241]AssetCheck: /Game/Demo Validating asset
+[2026.12.05-18.58.08:470][241]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.05-18.58.08:470][241]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.05-18.58.08:470][241]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.05-18.58.08:470][241]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.05-18.58.08:470][241]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.05-18.58.08:470][241]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.05-18.58.08:470][241]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.05-18.58.08:470][241]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.05-18.58.08:470][241]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.05-18.58.08:470][241]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.05-18.58.08:494][241]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.05-18.58.17:536][294]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2755.750732
+[2026.12.05-18.58.17:669][310]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.05-18.58.17:670][311]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2755.875488, Update Interval: 300.393677
+[2026.12.05-18.59.07:874][ 10]LogSlate: Could not load file for Slate resource: [../../../Engine/Plugins/Experimental/UAF/UAFMass/Resources/Icon128.png] file: [../../../Engine/Plugins/Experimental/UAF/UAFMass/Resources/Icon128.png]
+[2026.12.05-18.59.11:066][391]LogSlate: Could not load file for Slate resource: [../../../Engine/Plugins/Experimental/UAF/UAFMass/Resources/Icon128.png] file: [../../../Engine/Plugins/Experimental/UAF/UAFMass/Resources/Icon128.png]
+[2026.12.05-18.59.16:452][ 34]LogSlate: Could not load file for Slate resource: [../../../Engine/Plugins/Experimental/UAF/UAFMass/Resources/Icon128.png] file: [../../../Engine/Plugins/Experimental/UAF/UAFMass/Resources/Icon128.png]
+[2026.12.05-19.01.32:995][200]LogDatasmithContent: Do not use the UDatasmithStaticMeshCADImportData to store CAD data as the class is now deprecated.
+[2026.12.05-19.01.40:409][200]LogSlate: Window 'Message' being destroyed
+[2026.12.05-19.01.40:419][200]Message dialog closed, result: Ok, title: Message, text: Source code, config INI, and text files may need Find/Replace for:
+
+
+Demo
+
+Otherwise assets can be missing from cooked builds. Continue with rename?
+[2026.12.05-19.01.40:442][200]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.05-19.01.40:442][200]LogFileHelpers: Saving Map: /Game/Levels/Demo
+[2026.12.05-19.01.40:442][200]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Levels/Demo] ([1] browsable assets)...
+[2026.12.05-19.01.40:442][200]OBJ SavePackage: Finished generating thumbnails for package [/Game/Levels/Demo]
+[2026.12.05-19.01.40:501][200]LogUObjectHash: Compacting FUObjectHashTables data took   1.04ms
+[2026.12.05-19.01.40:513][200]LogSavePackage: Moving output files for package: /Game/Levels/Demo
+[2026.12.05-19.01.40:513][200]LogSavePackage: Moving '../../../../../../Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Saved/Demo0B321BB74824582CA6F4748DB6114E8B.tmp' to '../../../../../../Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/Levels/Demo.umap'
+[2026.12.05-19.01.40:521][200]LogFileHelpers: Saving Package: /Game/Demo
+[2026.12.05-19.01.40:521][200]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Demo] ([1] browsable assets)...
+[2026.12.05-19.01.40:521][200]OBJ SavePackage: Finished generating thumbnails for package [/Game/Demo]
+[2026.12.05-19.01.40:521][200]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Demo" FILE="../../../../../../Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/Demo.umap" SILENT=true
+[2026.12.05-19.01.40:528][200]LogSavePackage: Moving output files for package: /Game/Demo
+[2026.12.05-19.01.40:529][200]LogSavePackage: Moving '../../../../../../Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Saved/Demo73A96058403580958F46AB8B6932FA37.tmp' to '../../../../../../Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/Demo.umap'
+[2026.12.05-19.01.40:530][200]LogFileHelpers: InternalPromptForCheckoutAndSave took 87.523 ms (total: 16.0 sec)
+[2026.12.05-19.01.40:556][200]LogSlate: Prevented a slow task dialog from being summoned while a context menu was open
+[2026.12.05-19.01.40:556][200]LogContentValidation: Enabled validators:
+[2026.12.05-19.01.40:556][200]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.05-19.01.40:556][200]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.05-19.01.40:556][200]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.05-19.01.40:556][200]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.05-19.01.40:556][200]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.05-19.01.40:556][200]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.05-19.01.40:556][200]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.05-19.01.40:556][200]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.05-19.01.40:556][200]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.05-19.01.40:556][200]LogContentValidation: Display: Starting to validate 2 assets (0 associated objects such as actors)
+[2026.12.05-19.01.40:556][200]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.05-19.01.40:556][200]AssetCheck: /Game/Levels/Demo Validating asset
+[2026.12.05-19.01.40:556][200]AssetCheck: /Game/Demo Validating asset
+[2026.12.05-19.01.40:556][200]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.05-19.01.40:556][200]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.05-19.01.40:556][200]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.05-19.01.40:556][200]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 2
+[2026.12.05-19.01.40:556][200]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.05-19.01.40:556][200]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.05-19.01.40:556][200]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.05-19.01.40:556][200]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.05-19.01.40:556][200]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.05-19.01.40:556][200]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.05-19.01.40:574][200]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.05-19.01.46:593][896]Cmd: CLOSE_SLATE_MAINFRAME
+[2026.12.05-19.01.46:626][896]LogUObjectHash: Compacting FUObjectHashTables data took   0.98ms
+[2026.12.05-19.01.46:653][896]LogStall: Shutdown...
+[2026.12.05-19.01.46:658][896]LogStall: Shutdown complete.
+[2026.12.05-19.01.46:735][896]LogWorld: UWorld::CleanupWorld for World_10, bSessionEnded=true, bCleanupResources=true
+[2026.12.05-19.01.46:736][896]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.05-19.01.46:750][896]LogActorComponent: UnregisterComponent: (/Engine/Transient.World_10:PersistentLevel.PreviewGeometryActor_0.LineSetComponent_0) Not registered. Aborting.
+[2026.12.05-19.01.46:750][896]LogActorComponent: UnregisterComponent: (/Engine/Transient.World_10:PersistentLevel.PreviewGeometryActor_0.LineSetComponent_1) Not registered. Aborting.
+[2026.12.05-19.01.46:750][896]LogActorComponent: UnregisterComponent: (/Engine/Transient.World_10:PersistentLevel.PreviewGeometryActor_0.PointSetComponent_0) Not registered. Aborting.
+[2026.12.05-19.01.46:750][896]LogActorComponent: UnregisterComponent: (/Engine/Transient.World_10:PersistentLevel.PreviewGeometryActor_0.PointSetComponent_1) Not registered. Aborting.
+[2026.12.05-19.01.46:750][896]LogActorComponent: UnregisterComponent: (/Engine/Transient.World_10:PersistentLevel.PreviewGeometryActor_0.TriangleSetComponent_0) Not registered. Aborting.
+[2026.12.05-19.01.46:750][896]LogActorComponent: UnregisterComponent: (/Engine/Transient.World_10:PersistentLevel.PreviewGeometryActor_0.TriangleSetComponent_1) Not registered. Aborting.
+[2026.12.05-19.01.46:751][896]LogSpawn: Warning: UWorld::DestroyActor: World has no context! World: World_10, Actor: /Engine/Transient.World_10:PersistentLevel.PreviewGeometryActor_0
+[2026.12.05-19.01.46:752][896]LogSpawn: Warning: UWorld::DestroyActor: World has no context! World: World_10, Actor: /Engine/Transient.World_10:PersistentLevel.Actor_0
+[2026.12.05-19.01.46:752][896]LogActorComponent: UnregisterComponent: (/Engine/Transient.World_10:PersistentLevel.PreviewMeshActor_0.DynamicMeshComponent_0) Not registered. Aborting.
+[2026.12.05-19.01.46:752][896]LogSpawn: Warning: UWorld::DestroyActor: World has no context! World: World_10, Actor: /Engine/Transient.World_10:PersistentLevel.PreviewMeshActor_0
+[2026.12.05-19.01.46:779][896]LogSlate: Window 'BP_MannyVisual' being destroyed
+[2026.12.05-19.01.46:791][896]LogWorld: UWorld::CleanupWorld for World_11, bSessionEnded=true, bCleanupResources=true
+[2026.12.05-19.01.46:791][896]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.05-19.01.46:816][896]LogSlate: Window 'Mass Debugger' being destroyed
+[2026.12.05-19.01.46:821][896]LogSlate: Window 'Message Log' being destroyed
+[2026.12.05-19.01.46:825][896]LogSlate: Window 'Content Browser' being destroyed
+[2026.12.05-19.01.46:831][896]LogSlate: Window 'Plugins' being destroyed
+[2026.12.05-19.01.46:909][896]LogSlate: Window 'Crowd_Evacuation - Unreal Editor' being destroyed
+[2026.12.05-19.01.47:048][897]LogUObjectHash: Compacting FUObjectHashTables data took   1.04ms
+[2026.12.05-19.01.47:067][897]Cmd: QUIT_EDITOR
+[2026.12.05-19.01.47:067][898]LogCore: Engine exit requested (reason: UUnrealEdEngine::CloseEditor())
+[2026.12.05-19.01.47:077][898]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2026.12.05-19.01.47:080][898]LogStaticMesh: Abandoning remaining async distance field tasks for shutdown
+[2026.12.05-19.01.47:080][898]LogStaticMesh: Abandoning remaining async card representation tasks for shutdown
+[2026.12.05-19.01.47:083][898]LogWorld: UWorld::CleanupWorld for Demo, bSessionEnded=true, bCleanupResources=true
+[2026.12.05-19.01.47:084][898]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.05-19.01.47:084][898]LogMovieScene: USequencerBakeSubsystem subsystem deinitialized.
+[2026.12.05-19.01.47:094][898]LogTedsSettings: UTedsSettingsEditorSubsystem::Deinitialize
+[2026.12.05-19.01.47:112][898]LogLevelSequenceEditor: LevelSequenceEditor subsystem deinitialized.
+[2026.12.05-19.01.47:117][898]LogWorld: UWorld::CleanupWorld for World_6, bSessionEnded=true, bCleanupResources=true
+[2026.12.05-19.01.47:117][898]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.05-19.01.47:120][898]LogWorld: UWorld::CleanupWorld for World_5, bSessionEnded=true, bCleanupResources=true
+[2026.12.05-19.01.47:120][898]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.05-19.01.47:123][898]LogWorld: UWorld::CleanupWorld for World_4, bSessionEnded=true, bCleanupResources=true
+[2026.12.05-19.01.47:123][898]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.05-19.01.47:126][898]LogWorld: UWorld::CleanupWorld for World_3, bSessionEnded=true, bCleanupResources=true
+[2026.12.05-19.01.47:126][898]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.05-19.01.47:129][898]LogWorld: UWorld::CleanupWorld for World_2, bSessionEnded=true, bCleanupResources=true
+[2026.12.05-19.01.47:129][898]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.05-19.01.47:132][898]LogWorld: UWorld::CleanupWorld for World_1, bSessionEnded=true, bCleanupResources=true
+[2026.12.05-19.01.47:132][898]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.05-19.01.47:134][898]LogWorld: UWorld::CleanupWorld for World_0, bSessionEnded=true, bCleanupResources=true
+[2026.12.05-19.01.47:134][898]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.05-19.01.47:139][898]LogWorld: UWorld::CleanupWorld for World_7, bSessionEnded=true, bCleanupResources=true
+[2026.12.05-19.01.47:140][898]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.05-19.01.47:142][898]LogWorld: UWorld::CleanupWorld for World_8, bSessionEnded=true, bCleanupResources=true
+[2026.12.05-19.01.47:142][898]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.05-19.01.47:145][898]LogWorld: UWorld::CleanupWorld for World_9, bSessionEnded=true, bCleanupResources=true
+[2026.12.05-19.01.47:145][898]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.05-19.01.47:150][898]LogRuntimeTelemetry: Recording EnginePreExit events
+[2026.12.05-19.01.47:158][898]LogAnalytics: Display: [UEEditor.Rocket.Release] AnalyticsET::EndSession
+[2026.12.05-19.01.47:159][898]LogAudio: Display: Beginning Audio Device Manager Shutdown (Module: AudioMixerWasapi)...
+[2026.12.05-19.01.47:159][898]LogAudio: Display: Destroying 2 Remaining Audio Device(s)...
+[2026.12.05-19.01.47:160][898]LogAudio: Display: Audio Device unregistered from world 'Demo'.
+[2026.12.05-19.01.47:160][898]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 2
+[2026.12.05-19.01.47:160][898]LogAudio: Display: Audio Device unregistered from world 'World_10'.
+[2026.12.05-19.01.47:160][898]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=2, StreamState=4
+[2026.12.05-19.01.47:167][898]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.05-19.01.47:172][898]LogAudio: Display: Shutting down audio device while 1 references to it are still alive. For more information, compile with INSTRUMENT_AUDIODEVICE_HANDLES.
+[2026.12.05-19.01.47:172][898]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=1, StreamState=4
+[2026.12.05-19.01.47:178][898]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.05-19.01.47:182][898]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID -1
+[2026.12.05-19.01.47:182][898]LogAudio: Display: Audio Device Manager Shutdown
+[2026.12.05-19.01.47:191][898]LogWindowsTextInputMethodSystem: Activated input method: English (United Kingdom) - (Keyboard).
+[2026.12.05-19.01.47:196][898]LogSlate: Slate User Destroyed.  User Index 0, Is Virtual User: 0
+[2026.12.05-19.01.47:197][898]LogExit: Preparing to exit.
+[2026.12.05-19.01.47:313][898]LogUObjectHash: Compacting FUObjectHashTables data took   1.30ms
+[2026.12.05-19.01.47:316][898]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.ControlOutputFormat' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.05-19.01.48:203][898]LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PostWrite): 1 .ref files found, 1 referenced binaries
+[2026.12.05-19.01.48:203][898]LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 1 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 0 orphans deleted, 0 orphans locked (kept)
+[2026.12.05-19.01.48:206][898]LogEditorDataStorage: Deinitializing
+[2026.12.05-19.01.48:206][898]LogEditorDataStorage: De-initializing TEDS Compatibility.
+[2026.12.05-19.01.48:206][898]LogEditorDataStorage: De-initialized TEDS Compatibility.
+[2026.12.05-19.01.48:206][898]LogEditorDataStorage: De-initializing TEDS Core.
+[2026.12.05-19.01.48:206][898]LogEditorDataStorage: Resetting TEDS Core.
+[2026.12.05-19.01.48:207][898]LogEditorDataStorage: Reset TEDS Core.
+[2026.12.05-19.01.48:208][898]LogEditorDataStorage: De-initialized TEDS Core.
+[2026.12.05-19.01.48:319][898]LogDemo: Cleaned up 0 splitscreen connections, owner deletion: enabled
+[2026.12.05-19.01.48:337][898]LogExit: Editor shut down
+[2026.12.05-19.01.48:339][898]LogExit: Transaction tracking system shut down
+[2026.12.05-19.01.48:418][898]LogEditorDataStorage: Destroyed TEDS Core.
+[2026.12.05-19.01.48:418][898]LogEditorDataStorage: Destroyed TEDS Compatibility.
+[2026.12.05-19.01.48:444][898]LogEditorDataStorage: Destroyed TEDS Core.
+[2026.12.05-19.01.48:444][898]LogEditorDataStorage: Destroyed TEDS Compatibility.
+[2026.12.05-19.01.48:533][898]LogExit: Object subsystem successfully closed.
+[2026.12.05-19.01.48:630][898]LogShaderCompilers: Display: Exiting ShaderCompilingThread
+[2026.12.05-19.01.48:761][898]LogObjectProfiler: Shutdown
+[2026.12.05-19.01.48:761][898]LogMemoryProfiler: Shutdown
+[2026.12.05-19.01.48:761][898]LogNetworkingProfiler: Shutdown
+[2026.12.05-19.01.48:761][898]LogLoadingProfiler: Shutdown
+[2026.12.05-19.01.48:761][898]LogTimingProfiler: Shutdown
+[2026.12.05-19.01.48:762][898]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDGenericDebugDrawExtension] ...
+[2026.12.05-19.01.48:762][898]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDAccelerationStructuresExtension] ...
+[2026.12.05-19.01.48:762][898]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDCameraTracesExtension] ...
+[2026.12.05-19.01.48:762][898]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDParticleExtraDataExtension] ...
+[2026.12.05-19.01.48:762][898]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FPerformanceMetricsExtension] ...
+[2026.12.05-19.01.49:024][898]LogChaosDD: Chaos Debug Draw Shutdown
+[2026.12.05-19.01.49:034][898]LogHttp: Warning: [FHttpManager::Shutdown] Unbinding delegates for 1 outstanding Http Requests:
+[2026.12.05-19.01.49:034][898]LogHttp: Warning: 	verb=[POST] url=[https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7BEA71F327-48DA-BAC4-9F65-278BB3C9B7E3%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.8.4-58902052%2B%2B%2BUE5%2BRelease-5.8&UserID=ba4e8a8e48c41b5c294f839b80b3dfdb%7C575750135a7d49cb8e8fdb4bb8aca981%7C78bc6768-43ca-4a8d-9730-872d403f9286&AppEnvironment=datacollector-binary&UploadType=eteventstream] refs=[2] status=Processing
+[2026.12.05-19.01.49:546][898]LogEOSShared: FEOSSDKManager::Shutdown EOS_Shutdown Result=[EOS_Success]
+[2026.12.05-19.01.49:546][898]LogNFORDenoise: NFORDenoise function shutting down
+[2026.12.05-19.01.49:546][898]RenderDocPlugin: plugin has been unloaded.
+[2026.12.05-19.01.49:549][898]LogPakFile: Destroying PakPlatformFile
+[2026.12.05-19.01.49:965][898]LogD3D12RHI: ~FD3D12DynamicRHI
+[2026.12.05-19.01.50:020][898]LogExit: Exiting.
+[2026.12.05-19.01.50:037][898]Log file closed, 12/05/26 19:01:50
