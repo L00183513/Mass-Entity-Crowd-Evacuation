@@ -1,1 +1,7 @@
-UnrealEngine
+DerivedDataCache/
+Intermediate/
+Saved/
+Binaries/
+.vs.
+*.sim
+*.suo

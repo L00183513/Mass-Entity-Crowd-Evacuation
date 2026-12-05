@@ -2123,3 +2123,4 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.05-18.12.45:545][ 51]LogD3D12RHI: Compiled PathTracingMainRG for RTPSO in 22223.47 ms.
 [2026.12.05-18.12.45:821][ 52]LogD3D12RHI: Compiled PathTracingMainRG for RTPSO in 22499.74 ms.
 [2026.12.05-18.12.46:208][ 53]LogD3D12RHI: Compiled PathTracingMainRG for RTPSO in 22885.51 ms.
+[2026.12.05-18.14.05:935][292]LogDerivedDataCache: C:/Users/Ryan/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:29.074 and deleted 0 files with total size 0 MiB and 100 empty folders. Scanned 15812 files in 15866 folders with total size 320 MiB.
