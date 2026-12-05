@@ -4884,3 +4884,44 @@ Otherwise assets can be missing from cooked builds. Continue with rename?
 [2026.12.05-21.58.12:403][115]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4645.328125
 [2026.12.05-21.58.13:403][118]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
 [2026.12.05-21.58.13:403][118]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4645.995117, Update Interval: 350.544128
+[2026.12.05-22.02.53:107][950]LogUObjectHash: Compacting FUObjectHashTables data took   1.09ms
+[2026.12.05-22.02.53:110][950]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Relevant/Levels/Demo] ([1] browsable assets)...
+[2026.12.05-22.02.53:111][950]OBJ SavePackage: Finished generating thumbnails for package [/Game/Relevant/Levels/Demo]
+[2026.12.05-22.02.53:125][950]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Relevant/Levels/Demo_Auto4
+[2026.12.05-22.02.53:125][950]LogSavePackage: Moving '../../../../../../Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Saved/Demo_Auto43497EB8B44DC3F965FE5CA9372BA8858.tmp' to '../../../../../../Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Saved/Autosaves/Game/Relevant/Levels/Demo_Auto4.umap'
+[2026.12.05-22.02.53:128][950]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/Relevant/Levels/Demo' took 0.055
+[2026.12.05-22.02.53:128][950]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.055
+[2026.12.05-22.03.12:378][329]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.05-22.03.12:430][329]LogFileHelpers: Saving Map: /Game/Relevant/Levels/Demo
+[2026.12.05-22.03.12:430][329]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Relevant/Levels/Demo] ([1] browsable assets)...
+[2026.12.05-22.03.12:430][329]OBJ SavePackage: Finished generating thumbnails for package [/Game/Relevant/Levels/Demo]
+[2026.12.05-22.03.12:501][329]LogUObjectHash: Compacting FUObjectHashTables data took   1.06ms
+[2026.12.05-22.03.12:518][329]LogSavePackage: Moving output files for package: /Game/Relevant/Levels/Demo
+[2026.12.05-22.03.12:518][329]LogSavePackage: Moving '../../../../../../Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Saved/Demo2D6602FA4E6493C078F48D9486202115.tmp' to '../../../../../../Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Emerging Tech/Mass-Entity-Crowd-Evacuation/Crowd_Evacuation/Content/Relevant/Levels/Demo.umap'
+[2026.12.05-22.03.12:553][329]LogFileHelpers: InternalPromptForCheckoutAndSave took 175.778 ms (total: 2.86 sec)
+[2026.12.05-22.03.12:602][329]LogContentValidation: Enabled validators:
+[2026.12.05-22.03.12:603][329]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.05-22.03.12:603][329]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.05-22.03.12:603][329]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.05-22.03.12:603][329]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.05-22.03.12:603][329]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.05-22.03.12:603][329]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.05-22.03.12:603][329]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.05-22.03.12:603][329]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.05-22.03.12:603][329]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.05-22.03.12:603][329]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.05-22.03.12:603][329]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.05-22.03.12:603][329]AssetCheck: /Game/Relevant/Levels/Demo Validating asset
+[2026.12.05-22.03.12:603][329]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.05-22.03.12:603][329]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.05-22.03.12:603][329]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.05-22.03.12:603][329]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.05-22.03.12:603][329]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.05-22.03.12:603][329]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.05-22.03.12:603][329]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.05-22.03.12:603][329]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.05-22.03.12:603][329]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.05-22.03.12:603][329]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.05-22.05.01:278][ 54]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5054.194824
+[2026.12.05-22.05.02:278][ 57]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.05-22.05.02:278][ 57]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5054.862793, Update Interval: 339.870605
