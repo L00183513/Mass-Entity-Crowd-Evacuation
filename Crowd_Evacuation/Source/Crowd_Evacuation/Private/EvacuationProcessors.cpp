@@ -42,6 +42,7 @@ void UEvacuationProcessor::Execute(FMassEntityManager& EntityManager, FMassExecu
             for (FEvacuationFragment& Fragment : Fragments)
             {
                 Fragment.bEvacuationStarted = bStarted;
+                UE_LOG(LogTemp, Warning, TEXT("Agent Fragment Evacuation: %s"), Fragment.bEvacuationStarted ? TEXT("TRUE") : TEXT("FALSE"));
             }
         });
 }
