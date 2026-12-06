@@ -134477,3 +134477,7 @@ LogConfig: Set CVar [[r.VRS.EnableSoftware:1]]
 [2026.12.06-19.21.20:402][261]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 3533.929443
 [2026.12.06-19.21.21:401][264]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
 [2026.12.06-19.21.21:401][264]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3534.595703, Update Interval: 326.928314
+[2026.12.06-19.24.52:663][898]LogDerivedDataCache: C:/Users/Ryan/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:30.110 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 16144 files in 16240 folders with total size 330 MiB.
+[2026.12.06-19.27.39:071][397]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 3912.597412
+[2026.12.06-19.27.40:071][400]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.06-19.27.40:071][401]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3913.263428, Update Interval: 345.457336
