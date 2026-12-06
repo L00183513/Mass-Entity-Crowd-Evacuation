@@ -5,3 +5,21 @@ Binaries/
 .vs.
 *.sim
 *.suo
+
+
+# Unreal generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio generated files
+.vs/
+*.sln
+*.VC.db
+*.VC.opendb
+
+# Build outputs
+*.exe
+*.dll
+*.pdb
