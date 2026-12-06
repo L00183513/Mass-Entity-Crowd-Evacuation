@@ -14,5 +14,6 @@ public:
 
     UPROPERTY(BlueprintReadWrite, Category = "Evacuation")
     bool bEvacuationStarted = false;
-
+    UFUNCTION(BlueprintCallable, Category = "Evacuation")
+    void StartEvacuation();
 };
