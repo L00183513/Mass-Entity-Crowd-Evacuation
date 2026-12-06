@@ -12,8 +12,8 @@ class CROWD_EVACUATION_API UEvacuationProcessor : public UMassProcessor
 
 public:
     UEvacuationProcessor();
-protected:
 
+protected:
 
     virtual void ConfigureQueries(const TSharedRef<FMassEntityManager>& EntityManager) override;
 
